@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi I'm Zach 👋
+Data analyst skilled in Excel, SQL, and Tableau, with a focus on financial analytics.
+
+## Portfolio Projects
+*(coming soon)
 
 <!--
 **zachwoodmiz-analytics/zachwoodmiz-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
