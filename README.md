@@ -4,6 +4,7 @@ Data analyst skilled in Excel, SQL, and Tableau, with a focus on financial analy
 ## Portfolio Projects
 *(coming soon)
 
+📫 zachwoodmiz@gmail.com | https://www.linkedin.com/in/zach-wood-412032253/
 <!--
 **zachwoodmiz-analytics/zachwoodmiz-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
